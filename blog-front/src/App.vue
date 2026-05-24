@@ -15,7 +15,7 @@
     </main>
 
     <footer class="footer">
-      <p>© 2026 Мой блог. Задание 5.</p>
+      <p>2026 Мой блог. Задание 5.</p>
       <p>Почта: ayana.chagdurova127july@gmail.com</p>
     </footer>
   </div>
